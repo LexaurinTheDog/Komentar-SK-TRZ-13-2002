@@ -7,7 +7,7 @@ Komentár obsahuje **11 jednotiek** (§ 1 – § 9 článku I, Čl. II a Čl. II
 ## Základné údaje
 
 - **Predpis:** zákon č. 13/2002 Z. z. o podmienkach premeny niektorých rozpočtových organizácií a príspevkových organizácií na neziskové organizácie poskytujúce všeobecne prospešné služby (transformačný zákon) a ktorým sa mení a dopĺňa zákon č. 92/1991 Zb. o podmienkach prevodu majetku štátu na iné osoby v znení neskorších predpisov
-- **Schválený:** 18. decembra 2001, **vyhlásený:** 15. januára 2002 (čiastka 6/2002), **účinnosť:** 15. januára 2002 (Čl. III)
+- **Schválený:** 18. decembra 2001, **vyhlásený:** 15. januára 2002, **účinnosť:** 15. januára 2002 (Čl. III)
 - **Konsolidované znenie účinné od:** 1. 11. 2003 (verzia 20031101; podľa Slov-Lexu účinná aj ku dňu stiahnutia 19. 12. 2026)
 - **Zdroj znenia:** [Slov-Lex – verzia 20031101](https://static.slov-lex.sk/static/SK/ZZ/2002/13/20031101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2002/13/ZZ_2002_13_20031101.pdf)
 - **Budúce znenia:** Slov-Lex ku dňu stiahnutia neeviduje žiadne budúce znenie.
